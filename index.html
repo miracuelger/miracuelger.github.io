@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miraç Ülger – Portfolio</title>
+  <meta name="description" content="Portfolio of Miraç Ülger, aspiring software engineer and IT student at HTL Krems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <!-- Icons: Font Awesome (UI icons) + Devicon (technology logos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    // Apply theme before render to avoid a flash
+    try {
+      var t = localStorage.getItem("theme") ||
+        (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.dataset.theme = t;
+    } catch (e) {}
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232563eb'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='white' font-family='Arial' font-weight='bold'>MÜ</text></svg>">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">MÜ<span>.</span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#about" data-i18n="nav.about">About</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" href="https://github.com/miracuelger" target="_blank" rel="noopener" aria-label="GitHub">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-lang="en">EN</button>
+          <button type="button" data-lang="de">DE</button>
+        </div>
+        <button type="button" class="icon-btn theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+          <i class="fa-solid fa-moon icon-moon"></i>
+          <i class="fa-solid fa-sun icon-sun"></i>
+        </button>
+        <button type="button" class="icon-btn menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Hi, I'm</p>
+          <h1>Miraç Ülger</h1>
+          <p class="hero-role" data-i18n="hero.role">Aspiring Software Engineer</p>
+          <p class="hero-lead" data-i18n="hero.lead">IT student at HTL Krems (3rd year) on my way to becoming a software engineer. I love turning ideas into code that actually works.</p>
+          <div class="hero-buttons">
+            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-paper-plane"></i><span data-i18n="hero.cta">Get in touch</span></a>
+            <a href="https://github.com/miracuelger" target="_blank" rel="noopener" class="btn btn-ghost"><i class="fa-brands fa-github"></i>GitHub</a>
+          </div>
+          <div class="badge-open">
+            <span class="dot"></span>
+            <span data-i18n="hero.badge">Always building something new</span>
+          </div>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="code-window">
+            <div class="code-bar"><i></i><i></i><i></i><span>about.py</span></div>
+<pre><code><span class="k">class</span> <span class="c">Mirac</span>:
+    school   = <span class="s">"HTL Krems"</span>
+    focus    = <span class="s">"IT"</span>
+    year     = <span class="n">3</span>
+    langs    = [<span class="s">"C#"</span>, <span class="s">"Python"</span>, <span class="s">"PHP"</span>]
+    db       = <span class="s">"MySQL"</span>
+    os       = <span class="s">"Linux"</span>
+
+    <span class="k">def</span> <span class="f">goal</span>(self):
+        <span class="k">return</span> <span class="s">"Software Engineer"</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="about.title">About me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p data-i18n="about.p1">I'm an IT student at HTL Krems who spends the day writing code at school and then goes home to write some more. C#, Python and PHP are my everyday tools, and my goal is simple: become a software engineer who builds things people actually enjoy using.</p>
+            <p data-i18n="about.p2">My switch to Linux wasn't exactly planned. A while back I accidentally deleted Windows from my laptop, and since school wasn't going to wait for me, I installed Fedora and just kept going. I never went back. Today I'm on Kubuntu, and that little accident taught me more about computers than any tutorial ever could.</p>
+            <p data-i18n="about.p3">When I'm not in front of a screen, you'll find me at martial arts training, deep in a book or planning my next trip. And if you want to talk about code, tech or a cool side project, I'm always in. Those conversations are honestly the best part.</p>
+          </div>
+          <div class="facts">
+            <div class="fact">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <span class="fact-label" data-i18n="about.locationLabel">Location</span>
+                <span class="fact-value" data-i18n="about.location">Vienna, Austria</span>
+              </div>
+            </div>
+            <div class="fact">
+              <i class="fa-solid fa-school"></i>
+              <div>
+                <span class="fact-label" data-i18n="about.schoolLabel">School</span>
+                <span class="fact-value">HTL Krems</span>
+              </div>
+            </div>
+            <div class="fact">
+              <i class="fa-solid fa-bullseye"></i>
+              <div>
+                <span class="fact-label" data-i18n="about.goalLabel">Goal</span>
+                <span class="fact-value" data-i18n="about.goal">Software Engineer</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-title" data-i18n="about.strengthsTitle">Strengths</h3>
+        <div class="cards three">
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-comments"></i></div>
+            <h4 data-i18n="strengths.s1.title">Communication</h4>
+            <p data-i18n="strengths.s1.text">I explain things clearly and work well with others.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-bolt"></i></div>
+            <h4 data-i18n="strengths.s2.title">Fast learner</h4>
+            <p data-i18n="strengths.s2.text">I pick up new topics and tools quickly and enjoy learning.</p>
+          </div>
+          <div class="card">
+            <div class="card-icon"><i class="fa-solid fa-diagram-project"></i></div>
+            <h4 data-i18n="strengths.s3.title">Structured</h4>
+            <p data-i18n="strengths.s3.text">I plan ahead and work in an organised, forward-thinking way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title" data-i18n="skills.title">Skills</h2>
+
+        <h3 class="sub-title" data-i18n="skills.programming">Programming languages</h3>
+        <div class="cards three">
+          <div class="card lang-card">
+            <div class="lang-logo"><i class="devicon-csharp-plain colored"></i></div>
+            <h4>C#</h4>
+            <p data-i18n="skills.csharp">Object-oriented programming and desktop applications.</p>
+          </div>
+          <div class="card lang-card">
+            <div class="lang-logo"><i class="devicon-python-plain colored"></i></div>
+            <h4>Python</h4>
+            <p data-i18n="skills.python">Scripts, automation and small projects.</p>
+          </div>
+          <div class="card lang-card">
+            <div class="lang-logo"><i class="devicon-php-plain colored"></i></div>
+            <h4>PHP</h4>
+            <p data-i18n="skills.php">Server-side web development and dynamic websites.</p>
+          </div>
+        </div>
+
+        <div class="skill-groups">
+          <div class="skill-group">
+            <h3 class="sub-title" data-i18n="skills.web">Web development</h3>
+            <ul class="tags">
+              <li><i class="devicon-html5-plain colored"></i>HTML5</li>
+              <li><i class="devicon-css3-plain colored"></i>CSS3</li>
+              <li><i class="devicon-javascript-plain colored"></i>JavaScript</li>
+              <li><i class="devicon-jquery-plain colored"></i>jQuery</li>
+              <li><i class="devicon-bootstrap-plain colored"></i>Bootstrap</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="sub-title" data-i18n="skills.db">Databases</h3>
+            <ul class="tags">
+              <li><i class="devicon-mysql-original colored"></i>MySQL</li>
+              <li><i class="fa-solid fa-database"></i>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="sub-title" data-i18n="skills.os">Operating systems</h3>
+            <ul class="tags">
+              <li><i class="devicon-linux-plain"></i><span data-i18n="skills.linux">Linux (Kubuntu)</span></li>
+              <li><i class="devicon-windows8-original colored"></i>Windows</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3 class="sub-title">Office</h3>
+            <ul class="tags">
+              <li><i class="fa-solid fa-file-word" style="color:#2b579a"></i>Word</li>
+              <li><i class="fa-solid fa-file-excel" style="color:#217346"></i>Excel</li>
+              <li><i class="fa-solid fa-file-powerpoint" style="color:#d24726"></i>PowerPoint</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3 class="sub-title" data-i18n="skills.languages">Languages</h3>
+        <div class="languages">
+          <div class="language">
+            <div class="language-head">
+              <span data-i18n="lang.tr">Turkish</span>
+              <span class="language-level" data-i18n="lang.native">Native</span>
+            </div>
+            <div class="bar"><span style="--w:100%"></span></div>
+          </div>
+          <div class="language">
+            <div class="language-head">
+              <span data-i18n="lang.de">German</span>
+              <span class="language-level" data-i18n="lang.fluent">Fluent</span>
+            </div>
+            <div class="bar"><span style="--w:95%"></span></div>
+          </div>
+          <div class="language">
+            <div class="language-head">
+              <span data-i18n="lang.en">English</span>
+              <span class="language-level" data-i18n="lang.good">Good (B1)</span>
+            </div>
+            <div class="bar"><span style="--w:60%"></span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="edu.title">Education</h2>
+        <ol class="timeline">
+          <li class="timeline-item">
+            <span class="timeline-date"><span>09/2023</span> – <span data-i18n="edu.now">today</span></span>
+            <h4>HTL Krems</h4>
+            <p data-i18n="edu.htl">Information Technology · Krems an der Donau</p>
+          </li>
+          <li class="timeline-item">
+            <span class="timeline-date">09/2019 – 06/2023</span>
+            <h4>NÖMS Herzogenburg</h4>
+            <p data-i18n="edu.nms">Middle school · Herzogenburg</p>
+          </li>
+        </ol>
+
+        <h3 class="sub-title" data-i18n="edu.certTitle">Certificates</h3>
+        <div class="cert">
+          <div class="cert-icon"><i class="fa-solid fa-award"></i></div>
+          <div>
+            <h4>Cambridge English Certificate</h4>
+            <p data-i18n="edu.cert">Level B1 · 2023</p>
+          </div>
+        </div>
+
+        <h3 class="sub-title" data-i18n="interests.title">Interests</h3>
+        <ul class="tags tags-lg">
+          <li><i class="fa-solid fa-code"></i><span data-i18n="interests.i1">Building my own projects</span></li>
+          <li><i class="fa-solid fa-book-open"></i><span data-i18n="interests.i2">Reading</span></li>
+          <li><i class="fa-solid fa-hand-fist"></i><span data-i18n="interests.i3">Martial arts</span></li>
+          <li><i class="fa-solid fa-plane"></i><span data-i18n="interests.i4">Travelling</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact">
+        <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+        <p class="contact-lead" data-i18n="contact.lead">Got a question, an idea or just want to talk tech? Feel free to write me an email. I'll get back to you quickly.</p>
+        <div class="contact-buttons">
+          <a class="btn btn-primary btn-lg" href="mailto:miraculger899@gmail.com">
+            <i class="fa-solid fa-envelope"></i>miraculger899@gmail.com
+          </a>
+          <a class="btn btn-ghost btn-lg" href="https://github.com/miracuelger" target="_blank" rel="noopener">
+            <i class="fa-brands fa-github"></i>github.com/miracuelger
+          </a>
+        </div>
+        <button type="button" class="copy-btn" id="copyEmail">
+          <i class="fa-regular fa-copy"></i><span id="copyLabel" data-i18n="contact.copy">Copy email address</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Miraç Ülger</p>
+      <a href="https://github.com/miracuelger" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
